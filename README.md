@@ -1,4 +1,6 @@
 # Student Performance Analyzer
+## 🎥 Project Demo
+[▶ Watch the full project walkthrough](https://drive.google.com/file/d/1yxo98qmVeEBZ7iElb7FeNbAfDwxC_dfU/view?usp=sharing)
 
 A beginner-friendly, menu-driven Python project for managing student marks and reviewing class performance. It demonstrates modular programming, object-oriented design, input validation, JSON file storage, and simple NumPy/Pandas analysis.
 
